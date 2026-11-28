@@ -18,3 +18,5 @@ data/processed/
 Thumbs.db
 .vscode/
 .idea/
+
+models/*.joblib
