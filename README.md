@@ -180,7 +180,8 @@ traffic-prediction/
 
 | Member | Contribution |
 |--------|--------------|
-|        |              |
-|        |              |
-|        |              |
-|        |              |
+| Shashiraj Y Rao | EDA and Pre-processing |
+| Rohit HS | Classic model benchmarking |
+| S Shrivathsan | Boosting and Explainability |
+| Puttaraja B | Error analysis and Visualization |
+| Saisathvik K | UI and report |
