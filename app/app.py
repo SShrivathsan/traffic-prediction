@@ -228,7 +228,8 @@ with tabs[3]:
     st.dataframe(table.style.format({"MAE": "{:.1f}", "RMSE": "{:.1f}", "sMAPE_%": "{:.1f}", "R2": "{:.3f}",
                                      "MAE_peak": "{:.1f}", "train_s": "{:.2f}", "size_mb": "{:.2f}",
                                      "single_pred_ms": "{:.1f}"}, na_rep="—")
-                 .highlight_min(subset=["MAE", "RMSE", "MAE_peak"], color="#d4edda"),
+                 .highlight_min(subset=["MAE", "RMSE", "MAE_peak"],
+                                props="background-color: #2e7d32; color: white; font-weight: bold"),
                  width="stretch")
     st.caption("MAE_peak = MAE in weekday rush hours (06–09, 15–18). train_s = training time on train+validation. "
                "single_pred_ms = time to predict one hour.")
